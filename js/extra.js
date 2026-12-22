@@ -57,7 +57,7 @@ if(TG){
  FQ.onNav();
 }
 /* avatar: Telegram rasmi (S.ava.e==='tg' yoki avatar hali tanlanmagan bo'lsa) */
-const PH=U&&U.photo_url;
+const PH=U&&U.photo_url;FQ.photo=PH||'';
 const _setAva=setAva;
 setAva=function(el){_setAva(el);const a=S.ava||{};if(PH&&(a.e==='tg'||!S.ava)){el.textContent='';el.style.background=`#ddd url("${PH}") center/cover`}};
 $('#fAva').addEventListener('click',()=>{const g=$('#avG');if(!PH||!g)return;g.insertAdjacentHTML('afterbegin',`<button class="${!S.ava||S.ava.e==='tg'?'on':''}" data-e="tg" style="background:url('${PH}') center/cover" aria-label="Telegram rasmi"></button>`)});
