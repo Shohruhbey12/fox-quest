@@ -47,6 +47,8 @@ document.querySelector('#app .toast').insertAdjacentHTML('beforebegin',`
 
 GAMES.push(['pvp','⚔️','PvP jang','Boshqa o‘yinchi yoki do‘st bilan bellashing']);
 const hgs=$('#hGameS');if(hgs)hgs.textContent=GAMES.length+' ta so‘z o‘yini · +XP';
+/* bosh sahifada alohida PvP kartasi */
+const hg=$('#hGame');if(hg){hg.insertAdjacentHTML('afterend',`<button class="task gm" id="hPvp"><span class="e">⚔️</span><span class="tx"><b>PvP jang</b><small>Raqib yoki do‘st bilan bellashing · +15 XP</small></span><span class="chv">${ic('chev')}</span></button>`);$('#hPvp').onclick=()=>go('pvp')}
 const og=R.games;R.games=()=>{og();const b=$('#gList [data-go="pvp"] .tx small:last-child');if(b){const p=S.pvp;b.textContent=p&&(p.w+p.l+p.d)?`G‘alaba ${p.w} · Durang ${p.d} · Mag‘lub ${p.l}`:'Hali jang qilinmagan'}};
 
 const B=()=>$('#pvB');
