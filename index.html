@@ -478,7 +478,7 @@ h1,h2,h3,p{margin:0}
  <div class="stitle"><h1 id="spH">Fox Quest</h1><p id="spP">Tillarni o‘yin kabi<br>o‘rganing!</p>
   <svg class="sw" viewBox="0 0 120 14"><path d="M4 10C40 2 80 2 116 6" fill="none" stroke="#ffb81c" stroke-width="6" stroke-linecap="round"/></svg></div>
  <div class="sbot">
-  <div class="slang" id="spLang"><div class="lgrid" id="lGrid" role="radiogroup" aria-label="O‘rganmoqchi bo‘lgan til"></div><p class="lnote">Boshqa tillar keyinroq qo‘shiladi</p></div>
+  <div class="slang" id="spLang"><div class="lgrid" id="lGrid" role="radiogroup" aria-label="O‘rganmoqchi bo‘lgan til"></div></div>
   <div class="sname" id="spName"><input class="inp" id="nameIn" maxlength="20" placeholder="Ismingiz" autocomplete="given-name" aria-label="Ismingiz"></div>
   <div class="dots" id="spDots"><button class="on" aria-label="1-sahifa"></button><button aria-label="2-sahifa"></button><button aria-label="3-sahifa"></button><button aria-label="4-sahifa"></button></div>
   <button class="btn" id="spBtn"><span>Boshlash</span><span data-ic="arrow"></span></button>
@@ -837,11 +837,11 @@ const ui=(n,c='',st='')=>`<img class="ui ${c}" src="img/ui/${n}.webp" alt=""${st
 /* xaritadagi "salom" tulkisi: rasmdagi ruscha pufak kesiladi, o'rniga kurs tilidagi HELLO */
 const helloFox=()=>`<span class="cfoxw"><span class="fbub"${COURSE.dir==='rtl'?' dir="rtl"':''}>${esc(HELLO)}</span><span class="fx">${ui('fox_hello')}</span></span>`;
 const art=(f,sky,fox='',fs='')=>`<div class="a3d" style="background:${sky}"><img src="img/${f}.webp" alt="" decoding="async">${fox?`<img class="afox" id="${f}Fox" src="img/ui/${fox}.webp" alt="" style="${fs}">`:''}</div>`;
-const SPFOX=['fox_grad','fox_think','fox_jump','fox_hello'];
+const SPFOX=['fox_star','fox_think','fox_jump','fox_thumb'];
 /* tulki pastki panel ustida tursin: panel balandligi qadamga qarab o'zgaradi (til ro'yxati 3 qator) */
-function spFoxPos(){const f=$('#splash_bgFox'),b=$('#s-splash .sbot'),a=$('#app');if(!f||!b||!a)return;const H=a.clientHeight,top=b.offsetHeight-40,free=H-top-(H*.3);f.style.bottom=Math.max(top,H*.21)+'px';f.style.height=Math.max(90,Math.min(H*.37,free))+'px'}
+function spFoxPos(){const f=$('#splash_worldFox'),b=$('#s-splash .sbot'),a=$('#app');if(!f||!b||!a)return;const H=a.clientHeight,top=b.offsetHeight-40,free=H-top-(H*.3);f.style.bottom=Math.max(top,H*.21)+'px';f.style.height=Math.max(90,Math.min(H*.37,free))+'px'}
 addEventListener('resize',()=>requestAnimationFrame(spFoxPos));
-const artSplash=()=>art('splash_bg','linear-gradient(#58b0f0,#bde5fb 55%,#eaf8ff)',SPFOX[0],'left:3%;bottom:21%;height:37%');
+const artSplash=()=>art('splash_world','linear-gradient(#58b0f0,#bde5fb 55%,#eaf8ff)',SPFOX[0],'left:3%;bottom:21%;height:37%');
 const artAlif=()=>art('alif_bg','linear-gradient(#8fd0f7,#e4f6ff)','fox_idea','left:12%;bottom:0;height:100%');
 const artTalk=()=>art('talk_bg','linear-gradient(#bfe6fb,#eef9ff)','fox_music','left:50%;bottom:9%;height:62%;margin-left:-23%');
 const artMap=()=>art('map','linear-gradient(#8fd2f8,#c6eea0 18%)');
@@ -881,7 +881,7 @@ function switchCourse(id){const N=COURSES[id];if(!N||!N.ready||id===COURSE.id)re
  try{if(!localStorage.getItem(N.storageKey))localStorage.setItem(N.storageKey,JSON.stringify({name:S.name,sound:S.sound,lang:id,onb:S.onb}));localStorage.setItem('fq-course',id);sessionStorage.setItem('fq-sp',String(sp))}catch(e){}
  location.reload()}
 $('#lGrid').addEventListener('click',e=>{const b=e.target.closest('.lg');if(!b)return;const L=COURSES[b.dataset.l];if(!L.ready)return toast(L.name+' kursi tayyorlanmoqda — tez kunda qo‘shiladi! Hozircha '+COURSE.t.lang+'ni o‘rganing 🦊');if(L.id!==COURSE.id)return switchCourse(L.id);S.lang=L.id;save();lGrid()});
-function spSet(i){if(i>1&&!S.lang){toast('Avval o‘rganmoqchi bo‘lgan tilni tanlang');i=1}sp=i;const[h,p,b]=SPL[i];$('#spH').textContent=h;$('#spH').style.fontSize=i?'42px':'';$('#spLang').classList.toggle('on',i===1);requestAnimationFrame(spFoxPos);$('.stitle').classList.toggle('lq',i===1);if(i===1)lGrid();$('#spP').innerHTML=p;const sf=$('#splash_bgFox'),fx=i===3&&COURSE.id!=='ru'?'fox_jump':SPFOX[i];/* fox_hello rasmida ruscha "Привет!" bor */if(sf&&!sf.src.endsWith(fx+'.webp')){sf.src='img/ui/'+fx+'.webp';sf.style.animation='none';sf.offsetWidth;sf.style.animation=''}$('#spBtn span').textContent=b;$$('#spDots button').forEach((d,j)=>d.classList.toggle('on',j===i));$('#spName').classList.toggle('on',i===3);if(i===3)setTimeout(()=>$('#nameIn').focus(),300)}
+function spSet(i){if(i>1&&!S.lang){toast('Avval o‘rganmoqchi bo‘lgan tilni tanlang');i=1}sp=i;const[h,p,b]=SPL[i];$('#spH').textContent=h;$('#spH').style.fontSize=i?'42px':'';$('#spLang').classList.toggle('on',i===1);requestAnimationFrame(spFoxPos);$('.stitle').classList.toggle('lq',i===1);if(i===1)lGrid();$('#spP').innerHTML=p;const sf=$('#splash_worldFox'),fx=SPFOX[i];if(sf&&!sf.src.endsWith(fx+'.webp')){sf.src='img/ui/'+fx+'.webp';sf.style.animation='none';sf.offsetWidth;sf.style.animation=''}$('#spBtn span').textContent=b;$$('#spDots button').forEach((d,j)=>d.classList.toggle('on',j===i));$('#spName').classList.toggle('on',i===3);if(i===3)setTimeout(()=>$('#nameIn').focus(),300)}
 $('#spDots').addEventListener('click',e=>{const b=e.target.closest('button');if(b)spSet([...b.parentNode.children].indexOf(b))});
 $('#spBtn').onclick=()=>{if(sp<3)return spSet(sp+1);S.name=$('#nameIn').value.trim();S.onb=true;save();say(HELLO);go('home',{reset:true})};
 $('#nameIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('#spBtn').click()});
