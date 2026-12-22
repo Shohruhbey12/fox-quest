@@ -1,0 +1,31 @@
+/* TURK TILI — C1 qo‘shimcha darslari (LVMIX: yangi darslar + avtomatik mashqlar) */
+LVMIX({
+ankara:[
+['Davlat ramzlari|bayrak=bayroq=🇹🇷;marş=madhiya=🎵;arma=gerb=🛡️;tören=marosim=🎖️;anma günü=xotira kuni=🕯️|İstiklal Marşı her *törende okunur.=Istiqlol madhiyasi har bir marosimda ijro etiladi.=evde,derste;Bayrak özgürlüğün sembolüdür.=Bayroq erkinlik ramzidir.',
+ 'Rasmiy tashrif||Heyetimiz yarın Anıtkabir’i ziyaret edecek.=Delegatsiyamiz ertaga Anitqabrni ziyorat qiladi.;Program saat dokuzda başlayacak.=Dastur soat to‘qqizda boshlanadi.;Gerekli hazırlıklar yapılmıştır.=Zarur tayyorgarliklar ko‘rilgan.'],
+['Akademik yozuv|kaynakça=adabiyotlar ro‘yxati=📚;dipnot=izoh=🔖;alıntı=iqtibos=📜;özet=annotatsiya=📝;anahtar kelime=kalit so‘z=🔑|Makalenin sonunda bir *kaynakça bulunmaktadır.=Maqola oxirida adabiyotlar ro‘yxati mavjud.=resim,şarkı;Alıntıları dipnotta belirtin.=Iqtiboslarni izohda ko‘rsating.',
+ 'Ilmiy rahbar bilan||Tezinizin konusu nedir?=Dissertatsiyangiz mavzusi nima?;Türk ve Özbek dillerinin karşılaştırması.=Turk va o‘zbek tillarining qiyosiy tahlili.;Çok ilginç, kaynaklarınızı genişletin.=Juda qiziq, manbalaringizni kengaytiring.'],
+['Muzey katalogi|eser=asar=🖼️;dönem=davr=⏳;buluntu yeri=topilgan joy=📍;malzeme=material=🪨;envanter=ro‘yxat (inventar)=🗂️|Eserin *buluntu yeri Çorum’dur.=Asarning topilgan joyi — Chorum.=adı,rengi;Malzemesi bronzdur.=Materiali — bronza.',
+ 'Muzeyda tadqiqot||Bu eserin dönemi biliniyor mu?=Bu asarning davri ma’lummi?;Tunç Çağı’na ait olduğu düşünülüyor.=Bronza davriga oid deb hisoblanadi.;Bunu kanıtlayan bir belge var mı?=Buni isbotlovchi hujjat bormi?'],
+['Ijtimoiy tahlil|eğilim=tendensiya=📈;istatistik=statistika=📊;oran=ulush=🥧;anket=so‘rovnoma=📋;nüfus=aholi=👥|Şehir *nüfusu hızla artıyor.=Shahar aholisi tez o‘syapti.=parası,trafiği;Ankete göre gençlerin yarısı yurt dışına gitmek istiyor.=So‘rovnomaga ko‘ra yoshlarning yarmi chet elga ketmoqchi.',
+ 'Munozara||Bu eğilimin sebebi ne olabilir?=Bu tendensiyaning sababi nima bo‘lishi mumkin?;Bence iş imkânlarının azlığı.=Menimcha, ish imkoniyatlarining kamligi.;Ancak bu tek sebep olamaz.=Biroq bu yagona sabab bo‘la olmaydi.'],
+['Nozik his-tuyg‘ular|kırgın=ranjigan=😞;mahcup=uyalgan=😳;şaşkın=hayron=😲;minnettar=minnatdor=🙏;huzursuz=bezovta=😟|Onun sözlerine biraz *kırgınım.=Uning gaplaridan biroz ranjiganman.=mutluyum,açım;Yardımın için çok minnettarım.=Yordaming uchun juda minnatdorman.',
+ 'Yarashuv||Seni kırdıysam özür dilerim.=Seni ranjitgan bo‘lsam, kechirim so‘rayman.;Önemli değil, ben de biraz alıngandım.=Muhim emas, men ham biroz arazchi bo‘lib qolgandim.;Dostluğumuz her şeyden önemli.=Do‘stligimiz hamma narsadan muhim.'],
+['Raqamli dunyo|sosyal medya=ijtimoiy tarmoqlar=📱;paylaşım=post=📤;takipçi=obunachi=👥;yalan haber=soxta yangilik=🚫;algoritma=algoritm=🧮|*Sosyal medyada yalan haberler hızla yayılıyor.=Ijtimoiy tarmoqlarda soxta yangiliklar tez tarqalmoqda.=Gazetede,Kitapta;Algoritmalar ne göreceğimizi belirliyor.=Algoritmlar nimani ko‘rishimizni belgilaydi.',
+ 'Texnologiya haqida bahs||Sosyal medya bizi daha mı yalnız yapıyor?=Ijtimoiy tarmoqlar bizni yolg‘izroq qilyaptimi?;Bir ölçüde evet, ama bizi birbirimize de bağlıyor.=Ma’lum darajada ha, lekin bizni bir-birimizga ham bog‘laydi.;Önemli olan dengeyi kurmak.=Muhimi — muvozanatni topish.']
+],
+safran:[
+['Uy tuzilishi|oda=xona=🚪;sofa=dahliz (zal)=🛋️;yüklük=taxmon=🗄️;ocak=o‘choq=🔥;ahşap tavan=yog‘och shift=🪵|Her *odada bir yüklük bulunurmuş.=Har bir xonada taxmon bo‘lar ekan.=evde,sokakta;Ahşap tavanlar çok süslüymüş.=Yog‘och shiftlar juda bezakli ekan.',
+ 'Ko‘shk ichida||Bu dolap ne işe yararmış?=Bu shkaf nima uchun xizmat qilar ekan?;Yatakları gündüz burada saklarlarmış.=Kunduzi to‘shaklarni shu yerda saqlashar ekan.;Bizim evlerdeki taxmon gibi!=Bizning uylardagi taxmonga o‘xshaydi!'],
+['Qishloq iqtisodi|çiftçi=fermer=🧑‍🌾;kooperatif=kooperativ=🤝;gelir=daromad=💰;mevsimlik=mavsumiy=🗓️;yerel ürün=mahalliy mahsulot=🧺|*Çiftçilerin geliri mevsimlik.=Fermerlarning daromadi mavsumiy.=Öğrencilerin,Doktorların;Yerel ürünler pazarda satılıyor.=Mahalliy mahsulotlar bozorda sotilmoqda.',
+ 'Fermer bilan||Safran yetiştirmek kârlı mı?=Zafaron yetishtirish foydalimi?;Kârlı ama çok emek istiyor.=Foydali, lekin ko‘p mehnat talab qiladi.;Kooperatif size destek oluyor mu?=Kooperativ sizga yordam beryaptimi?'],
+['Biznes muloqoti|toplantı=majlis=👔;gündem=kun tartibi=📋;teklif=taklif=📨;bütçe=byudjet=💰;son tarih=muddat=⏰|Toplantının *gündemi hazır.=Majlisning kun tartibi tayyor.=bütçesi,yemeği;Son tarih gelecek cuma.=Muddat kelasi juma.',
+ 'Biznes majlisi||Teklifimizi değerlendirdiniz mi?=Taklifimizni ko‘rib chiqdingizmi?;Evet, ancak bütçe konusunda bazı soru işaretlerimiz var.=Ha, biroq byudjet bo‘yicha ba’zi savollarimiz bor.;Bunu birlikte netleştirebiliriz.=Buni birga aniqlashtirishimiz mumkin.'],
+['Til va madaniyat|deyim=ibora=💬;çeviri=tarjima=🔁;çevirmen=tarjimon=🧑‍💼;anlam kaybı=ma’no yo‘qotilishi=📉;kültürel=madaniy=🎭|Bazı deyimlerin *çevirisi çok zor.=Ba’zi iboralarning tarjimasi juda qiyin.=adı,sesi;Çeviride anlam kaybı olabilir.=Tarjimada ma’no yo‘qolishi mumkin.',
+ 'Tarjimon bilan||Bu deyimi Özbekçeye nasıl çevirirsiniz?=Bu iborani o‘zbekchaga qanday tarjima qilasiz?;Birebir değil, anlamını vermeye çalışırım.=So‘zma-so‘z emas, ma’nosini berishga harakat qilaman.;Haklısınız, kültür de çevrilmeli.=Haqsiz, madaniyat ham tarjima qilinishi kerak.'],
+['Adabiy tanqid|eleştirmen=tanqidchi=🧐;eleştiri=tanqid=📝;övmek=maqtamoq=👏;yermek=yomonlamoq=👎;okur=o‘quvchi=📖|Eleştirmenler romanı çok *övdü.=Tanqidchilar romanni juda maqtashdi.=yerdi,sattı;Okurlar da kitabı çok sevdi.=O‘quvchilar ham kitobni juda yaxshi ko‘rdi.',
+ 'Kitob klubida||Romanın sonunu nasıl yorumluyorsun?=Romanning oxirini qanday talqin qilasan?;Bence açık uçlu bir son.=Menimcha, ochiq yakun.;Okura düşünme fırsatı veriyor.=O‘quvchiga o‘ylash imkonini beradi.'],
+['C1 yakuni: nutq|hitap etmek=murojaat qilmoq=🎤;vurgu=urg‘u=❗;tonlama=ohang=🎵;duraklama=to‘xtam=⏸️;etkili=ta’sirli=💥|Etkili bir konuşmada *duraklamalar önemlidir.=Ta’sirli nutqda to‘xtamlar muhim.=yemekler,şarkılar;Dinleyicilere doğrudan hitap edin.=Tinglovchilarga to‘g‘ridan-to‘g‘ri murojaat qiling.',
+ 'C1 yakuni||Konuşman çok etkileyiciydi.=Nutqing juda ta’sirli edi.;Teşekkür ederim, çok heyecanlanmıştım.=Rahmat, juda hayajonlangan edim.;Hiç belli olmuyordu!=Umuman sezilmadi!']
+]
+});
