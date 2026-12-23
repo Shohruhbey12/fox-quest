@@ -55,6 +55,8 @@ h1,h2,h3,p{margin:0}
 .lg:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
 .lg .lf{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:13px;color:#fff;overflow:hidden}
 .lg .lf .ui{width:34px;height:34px}
+.lg .lf img,.crs .lf img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.lg .lf,.crs .lf{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 .lg b{display:block;font-size:14.5px;font-weight:900;line-height:1.1}
 .lg small{display:block;font-size:11.5px;font-weight:700;color:var(--mute)}
 .lg.on{border-color:var(--g2);background:#eafbe6;box-shadow:0 3px 0 var(--g2)}
@@ -875,7 +877,7 @@ const R={};
 let sp=0;const SPL=[['Fox Quest','Tillarni o‘yin kabi<br>o‘rganing!','Boshlash'],['Qaysi tilni','o‘rganmoqchisiz?','Davom etish'],['Har kuni 10 daqiqa','Kichik darslar —<br>katta natija!','Keyingi'],['Tanishaylik!','Ismingiz nima?','Ketdik!']];
 /* tillar ro'yxati — courses/index.js dagi kurslardan */
 const LANGS=COURSE_ORDER.map(k=>COURSES[k]);
-function lGrid(el='#lGrid'){$(el).innerHTML=LANGS.map(L=>{const k=L.id,on=COURSE.id===k;return `<button class="lg ${L.ready?'':'dim'} ${on?'on':''}" data-l="${k}" role="radio" aria-checked="${on}"><span class="lf" style="background:${L.flag};${L.flagDark?'color:#13284f;text-shadow:0 0 3px #fff':''}">${L.badge}</span><span><b>${L.name}</b><small lang="${L.bcp47}" dir="${L.dir}">${L.native}</small></span>${L.ready?'':'<span class="soon">TEZ KUNDA</span>'}</button>`}).join('')}
+function lGrid(el='#lGrid'){$(el).innerHTML=LANGS.map(L=>{const k=L.id,on=COURSE.id===k;return `<button class="lg ${L.ready?'':'dim'} ${on?'on':''}" data-l="${k}" role="radio" aria-checked="${on}"><span class="lf"><img src="img/lang/${L.id}.webp" alt=""></span><span><b>${L.name}</b><small lang="${L.bcp47}" dir="${L.dir}">${L.native}</small></span>${L.ready?'':'<span class="soon">TEZ KUNDA</span>'}</button>`}).join('')}
 /* boshqa tayyor kurs tanlansa — o'sha kursni yuklash (har kursning progressi alohida kalitda) */
 function switchCourse(id){const N=COURSES[id];if(!N||!N.ready||id===COURSE.id)return;
  try{if(!localStorage.getItem(N.storageKey))localStorage.setItem(N.storageKey,JSON.stringify({name:S.name,sound:S.sound,lang:id,onb:S.onb}));localStorage.setItem('fq-course',id);sessionStorage.setItem('fq-sp',String(sp))}catch(e){}
@@ -1411,7 +1413,7 @@ R.prof=()=>{$('#fName').value=S.name;setAva($('#fAva'));$('#fAva').insertAdjacen
  /* barcha kurslar: har birining progressi o'z kalitida (faqat o'qiladi) */
  $('#fCourses').innerHTML=LANGS.filter(c=>c.ready).map(c=>{let d=c.id===COURSE.id?S:null;if(!d)try{d=JSON.parse(localStorage.getItem(c.storageKey)||'null')}catch(e){}
   const xp=d&&d.xp||0,n=d&&d.done?Object.keys(d.done).length:0;
-  return `<button class="crs" data-l="${c.id}"><span class="lf" style="background:${c.flag};${c.flagDark?'color:#13284f;text-shadow:0 0 3px #fff':''}">${c.badge}</span><span class="tx"><b>${c.name}</b><small>${xp||n?xp+' XP · '+n+' ta dars':'Hali boshlanmagan'}</small></span>${c.id===COURSE.id?'<span class="cur">HOZIR</span>':ic('chev')}</button>`}).join('');
+  return `<button class="crs" data-l="${c.id}"><span class="lf"><img src="img/lang/${c.id}.webp" alt=""></span><span class="tx"><b>${c.name}</b><small>${xp||n?xp+' XP · '+n+' ta dars':'Hali boshlanmagan'}</small></span>${c.id===COURSE.id?'<span class="cur">HOZIR</span>':ic('chev')}</button>`}).join('');
  $('#fSnd').checked=S.sound;$('#fSlow').checked=!!S.slow};
 $('#fGoal').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;S.goal=+b.dataset.g;save();R.prof();toast('Kunlik maqsad: '+S.goal+' XP')});
 $('#fCourses').addEventListener('click',e=>{const b=e.target.closest('.crs');if(!b||b.dataset.l===COURSE.id)return;switchCourse(b.dataset.l)});
