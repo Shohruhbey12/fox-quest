@@ -109,6 +109,7 @@ h1,h2,h3,p{margin:0}
 /* path */
 .mapw{flex:1;overflow-y:auto;margin:0 10px calc(10px + env(safe-area-inset-bottom) + var(--nb,0px));border-radius:26px;border:3px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.08);scrollbar-width:none}
 .mapw{background:#6fcb52}
+#mapw{margin-bottom:10px}
 .map{position:relative;width:100%;aspect-ratio:360/640;min-height:100%}
 .map>.a3d img{object-fit:fill}
 .node{position:absolute;transform:translate(-50%,-58%);width:76px;height:72px;padding:0;background:none;border:0;transition:transform .15s}
@@ -516,6 +517,7 @@ h1,h2,h3,p{margin:0}
 <section class="scr" id="s-path" aria-label="Kurs yo‘li">
  <div class="top"><button class="ib" data-back aria-label="Orqaga" data-ic="back"></button><h2>Kurs yo‘li</h2><button class="ib" data-go="prog" aria-label="Natijalar"><img class="ui" src="img/ui/trophy.webp" alt="" style="width:34px;height:34px"></button></div>
  <div class="mapbox"><div class="mapw" id="mapw"><div class="map ru" id="map"></div></div><div class="rumini" id="mini"></div></div>
+ <nav class="tabs" data-tab="path"></nav>
 </section>
 
 <!-- 4. ALPHABET -->
